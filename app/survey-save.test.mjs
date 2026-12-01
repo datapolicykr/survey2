@@ -34,3 +34,5 @@ response=await POST(editRequest());assert.equal(response.status,401);assert.equa
 globalThis.fetch=async(url,options)=>{if(url.includes('/rpc/'))return Response.json([]);captured=JSON.parse(options.body);inserts++;return new Response(null,{status:201})};
 response=await POST(editRequest());assert.equal(response.status,201);assert.equal(inserts,1);assert.equal(captured.survey_details.facility_key,'clinic-1');
 console.log('PASS: 추가 조사항목 저장, 수정 권한 거부, 담당병원 키와 수정 이력 보존');
+
+response=await POST(request({...draft,contact:'담당자 연락처'}));assert.equal(response.status,201);assert.equal(captured.field_memo,'현장 확인 완료 / 담당자 연락처');
