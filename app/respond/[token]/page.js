@@ -3,6 +3,7 @@ import {use,useEffect,useState} from 'react';
 import SurveyTab from '../../SurveyTab';
 import {freshSurvey} from '../../survey-costs';
 import '../../survey-tab.css';
+import '../../redesign.css';
 import './respond.css';
 export default function Respond({params}){const {token}=use(params);const [s,setS]=useState(null),[message,setMessage]=useState('설문을 불러오는 중…'),[saving,setSaving]=useState(false),[done,setDone]=useState(false),[consent,setConsent]=useState(false);
 useEffect(()=>{let active=true;fetch('/api/invitations?token='+encodeURIComponent(token)).then(async r=>{const d=await r.json();if(!r.ok)throw Error(d.error);if(active){setS({...freshSurvey(),...d});setMessage('')}}).catch(e=>active&&setMessage(e.message));return()=>{active=false}},[token]);

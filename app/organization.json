@@ -1,0 +1,657 @@
+[
+  {
+    "department": "한국영업총괄본부",
+    "headquarters": null,
+    "sort_order": 2
+  },
+  {
+    "department": "서울동부영업본부",
+    "headquarters": "서울동부영업본부",
+    "sort_order": 3
+  },
+  {
+    "department": "서울광진지점",
+    "headquarters": "서울동부영업본부",
+    "sort_order": 4
+  },
+  {
+    "department": "동대문지점",
+    "headquarters": "서울동부영업본부",
+    "sort_order": 10
+  },
+  {
+    "department": "송파지점",
+    "headquarters": "서울동부영업본부",
+    "sort_order": 14
+  },
+  {
+    "department": "잠실지점",
+    "headquarters": "서울동부영업본부",
+    "sort_order": 18
+  },
+  {
+    "department": "서울서부영업본부",
+    "headquarters": "서울서부영업본부",
+    "sort_order": 23
+  },
+  {
+    "department": "마포지점",
+    "headquarters": "서울서부영업본부",
+    "sort_order": 24
+  },
+  {
+    "department": "양천지점",
+    "headquarters": "서울서부영업본부",
+    "sort_order": 29
+  },
+  {
+    "department": "은평지점",
+    "headquarters": "서울서부영업본부",
+    "sort_order": 35
+  },
+  {
+    "department": "구로지점",
+    "headquarters": "서울서부영업본부",
+    "sort_order": 40
+  },
+  {
+    "department": "서울강서지점",
+    "headquarters": "서울서부영업본부",
+    "sort_order": 44
+  },
+  {
+    "department": "영등포지점",
+    "headquarters": "서울서부영업본부",
+    "sort_order": 49
+  },
+  {
+    "department": "서대문지점",
+    "headquarters": "서울서부영업본부",
+    "sort_order": 55
+  },
+  {
+    "department": "서울남부영업본부",
+    "headquarters": "서울남부영업본부",
+    "sort_order": 58
+  },
+  {
+    "department": "관악지점",
+    "headquarters": "서울남부영업본부",
+    "sort_order": 59
+  },
+  {
+    "department": "서초지점",
+    "headquarters": "서울남부영업본부",
+    "sort_order": 64
+  },
+  {
+    "department": "동작지점",
+    "headquarters": "서울남부영업본부",
+    "sort_order": 69
+  },
+  {
+    "department": "반포지점",
+    "headquarters": "서울남부영업본부",
+    "sort_order": 74
+  },
+  {
+    "department": "서울북부영업본부",
+    "headquarters": "서울북부영업본부",
+    "sort_order": 78
+  },
+  {
+    "department": "중랑지점",
+    "headquarters": "서울북부영업본부",
+    "sort_order": 79
+  },
+  {
+    "department": "노원지점",
+    "headquarters": "서울북부영업본부",
+    "sort_order": 84
+  },
+  {
+    "department": "서울강북지점",
+    "headquarters": "서울북부영업본부",
+    "sort_order": 88
+  },
+  {
+    "department": "성북지점",
+    "headquarters": "서울북부영업본부",
+    "sort_order": 95
+  },
+  {
+    "department": "종로지점",
+    "headquarters": "서울북부영업본부",
+    "sort_order": 100
+  },
+  {
+    "department": "서울중부영업본부",
+    "headquarters": "서울중부영업본부",
+    "sort_order": 103
+  },
+  {
+    "department": "삼성지점",
+    "headquarters": "서울중부영업본부",
+    "sort_order": 104
+  },
+  {
+    "department": "논현지점",
+    "headquarters": "서울중부영업본부",
+    "sort_order": 108
+  },
+  {
+    "department": "역삼지점",
+    "headquarters": "서울중부영업본부",
+    "sort_order": 113
+  },
+  {
+    "department": "서울중구지점",
+    "headquarters": "서울중부영업본부",
+    "sort_order": 118
+  },
+  {
+    "department": "인천영업본부",
+    "headquarters": "인천영업본부",
+    "sort_order": 122
+  },
+  {
+    "department": "인천지점",
+    "headquarters": "인천영업본부",
+    "sort_order": 123
+  },
+  {
+    "department": "인천서부지점",
+    "headquarters": "인천영업본부",
+    "sort_order": 127
+  },
+  {
+    "department": "인천남부지점",
+    "headquarters": "인천영업본부",
+    "sort_order": 131
+  },
+  {
+    "department": "인천남동지점",
+    "headquarters": "인천영업본부",
+    "sort_order": 136
+  },
+  {
+    "department": "인천북부지점",
+    "headquarters": "인천영업본부",
+    "sort_order": 142
+  },
+  {
+    "department": "경기동부영업본부",
+    "headquarters": "경기동부영업본부",
+    "sort_order": 147
+  },
+  {
+    "department": "이천지점",
+    "headquarters": "경기동부영업본부",
+    "sort_order": 148
+  },
+  {
+    "department": "경기광주지점",
+    "headquarters": "경기동부영업본부",
+    "sort_order": 153
+  },
+  {
+    "department": "안성지점",
+    "headquarters": "경기동부영업본부",
+    "sort_order": 157
+  },
+  {
+    "department": "성남지점",
+    "headquarters": "경기동부영업본부",
+    "sort_order": 160
+  },
+  {
+    "department": "분당지점",
+    "headquarters": "경기동부영업본부",
+    "sort_order": 164
+  },
+  {
+    "department": "판교지점",
+    "headquarters": "경기동부영업본부",
+    "sort_order": 168
+  },
+  {
+    "department": "경기서남영업본부",
+    "headquarters": "경기서남영업본부",
+    "sort_order": 173
+  },
+  {
+    "department": "광명지점",
+    "headquarters": "경기서남영업본부",
+    "sort_order": 174
+  },
+  {
+    "department": "시흥지점",
+    "headquarters": "경기서남영업본부",
+    "sort_order": 179
+  },
+  {
+    "department": "안양지점",
+    "headquarters": "경기서남영업본부",
+    "sort_order": 183
+  },
+  {
+    "department": "경기서부지점",
+    "headquarters": "경기서남영업본부",
+    "sort_order": 189
+  },
+  {
+    "department": "안산지점",
+    "headquarters": "경기서남영업본부",
+    "sort_order": 193
+  },
+  {
+    "department": "경기서북영업본부",
+    "headquarters": "경기서북영업본부",
+    "sort_order": 199
+  },
+  {
+    "department": "부천북부지점",
+    "headquarters": "경기서북영업본부",
+    "sort_order": 200
+  },
+  {
+    "department": "부천남부지점",
+    "headquarters": "경기서북영업본부",
+    "sort_order": 204
+  },
+  {
+    "department": "일산지점",
+    "headquarters": "경기서북영업본부",
+    "sort_order": 207
+  },
+  {
+    "department": "파주지점",
+    "headquarters": "경기서북영업본부",
+    "sort_order": 212
+  },
+  {
+    "department": "김포지점",
+    "headquarters": "경기서북영업본부",
+    "sort_order": 217
+  },
+  {
+    "department": "덕양지점",
+    "headquarters": "경기서북영업본부",
+    "sort_order": 221
+  },
+  {
+    "department": "경기남부영업본부",
+    "headquarters": "경기남부영업본부",
+    "sort_order": 226
+  },
+  {
+    "department": "광교지점",
+    "headquarters": "경기남부영업본부",
+    "sort_order": 227
+  },
+  {
+    "department": "동탄지점",
+    "headquarters": "경기남부영업본부",
+    "sort_order": 232
+  },
+  {
+    "department": "수원지점",
+    "headquarters": "경기남부영업본부",
+    "sort_order": 236
+  },
+  {
+    "department": "화성지점",
+    "headquarters": "경기남부영업본부",
+    "sort_order": 241
+  },
+  {
+    "department": "평택지점",
+    "headquarters": "경기남부영업본부",
+    "sort_order": 247
+  },
+  {
+    "department": "오산지점",
+    "headquarters": "경기남부영업본부",
+    "sort_order": 251
+  },
+  {
+    "department": "경기북부영업본부",
+    "headquarters": "경기북부영업본부",
+    "sort_order": 254
+  },
+  {
+    "department": "의정부지점",
+    "headquarters": "경기북부영업본부",
+    "sort_order": 255
+  },
+  {
+    "department": "남양주지점",
+    "headquarters": "경기북부영업본부",
+    "sort_order": 260
+  },
+  {
+    "department": "구리지점",
+    "headquarters": "경기북부영업본부",
+    "sort_order": 265
+  },
+  {
+    "department": "서울강동지점",
+    "headquarters": "경기북부영업본부",
+    "sort_order": 270
+  },
+  {
+    "department": "포천지점",
+    "headquarters": "경기북부영업본부",
+    "sort_order": 277
+  },
+  {
+    "department": "강원영업본부",
+    "headquarters": "강원영업본부",
+    "sort_order": 281
+  },
+  {
+    "department": "강원동부지점",
+    "headquarters": "강원영업본부",
+    "sort_order": 282
+  },
+  {
+    "department": "강원남부지점",
+    "headquarters": "강원영업본부",
+    "sort_order": 285
+  },
+  {
+    "department": "강원북부지점",
+    "headquarters": "강원영업본부",
+    "sort_order": 290
+  },
+  {
+    "department": "충남영업본부",
+    "headquarters": "충남영업본부",
+    "sort_order": 296
+  },
+  {
+    "department": "충남서부지점",
+    "headquarters": "충남영업본부",
+    "sort_order": 297
+  },
+  {
+    "department": "충남남부지점",
+    "headquarters": "충남영업본부",
+    "sort_order": 302
+  },
+  {
+    "department": "천안지점",
+    "headquarters": "충남영업본부",
+    "sort_order": 306
+  },
+  {
+    "department": "천안서부지점",
+    "headquarters": "충남영업본부",
+    "sort_order": 311
+  },
+  {
+    "department": "충북영업본부",
+    "headquarters": "충북영업본부",
+    "sort_order": 316
+  },
+  {
+    "department": "청주지점",
+    "headquarters": "충북영업본부",
+    "sort_order": 317
+  },
+  {
+    "department": "청주남부지점",
+    "headquarters": "충북영업본부",
+    "sort_order": 321
+  },
+  {
+    "department": "충북지점",
+    "headquarters": "충북영업본부",
+    "sort_order": 324
+  },
+  {
+    "department": "대전지점",
+    "headquarters": "충북영업본부",
+    "sort_order": 329
+  },
+  {
+    "department": "대전동부지점",
+    "headquarters": "충북영업본부",
+    "sort_order": 334
+  },
+  {
+    "department": "대전서부지점",
+    "headquarters": "충북영업본부",
+    "sort_order": 340
+  },
+  {
+    "department": "대구영업본부",
+    "headquarters": "대구영업본부",
+    "sort_order": 343
+  },
+  {
+    "department": "대구지점",
+    "headquarters": "대구영업본부",
+    "sort_order": 344
+  },
+  {
+    "department": "대구동부지점",
+    "headquarters": "대구영업본부",
+    "sort_order": 349
+  },
+  {
+    "department": "대구서부지점",
+    "headquarters": "대구영업본부",
+    "sort_order": 354
+  },
+  {
+    "department": "대구북부지점",
+    "headquarters": "대구영업본부",
+    "sort_order": 358
+  },
+  {
+    "department": "대구남부지점",
+    "headquarters": "대구영업본부",
+    "sort_order": 362
+  },
+  {
+    "department": "경남영업본부",
+    "headquarters": "경남영업본부",
+    "sort_order": 366
+  },
+  {
+    "department": "경남동부지점",
+    "headquarters": "경남영업본부",
+    "sort_order": 367
+  },
+  {
+    "department": "경남서부지점",
+    "headquarters": "경남영업본부",
+    "sort_order": 371
+  },
+  {
+    "department": "경남남부지점",
+    "headquarters": "경남영업본부",
+    "sort_order": 375
+  },
+  {
+    "department": "경남북부지점",
+    "headquarters": "경남영업본부",
+    "sort_order": 379
+  },
+  {
+    "department": "경남중부지점",
+    "headquarters": "경남영업본부",
+    "sort_order": 386
+  },
+  {
+    "department": "제주지점",
+    "headquarters": "경남영업본부",
+    "sort_order": 392
+  },
+  {
+    "department": "경북영업본부",
+    "headquarters": "경북영업본부",
+    "sort_order": 398
+  },
+  {
+    "department": "경북지점",
+    "headquarters": "경북영업본부",
+    "sort_order": 399
+  },
+  {
+    "department": "포항지점",
+    "headquarters": "경북영업본부",
+    "sort_order": 404
+  },
+  {
+    "department": "울산지점",
+    "headquarters": "경북영업본부",
+    "sort_order": 409
+  },
+  {
+    "department": "울산중부지점",
+    "headquarters": "경북영업본부",
+    "sort_order": 415
+  },
+  {
+    "department": "경북남부지점",
+    "headquarters": "경북영업본부",
+    "sort_order": 420
+  },
+  {
+    "department": "경북북부지점",
+    "headquarters": "경북영업본부",
+    "sort_order": 424
+  },
+  {
+    "department": "부산영업본부",
+    "headquarters": "부산영업본부",
+    "sort_order": 428
+  },
+  {
+    "department": "부산지점",
+    "headquarters": "부산영업본부",
+    "sort_order": 429
+  },
+  {
+    "department": "부산동부지점",
+    "headquarters": "부산영업본부",
+    "sort_order": 434
+  },
+  {
+    "department": "부산서부지점",
+    "headquarters": "부산영업본부",
+    "sort_order": 438
+  },
+  {
+    "department": "부산남부지점",
+    "headquarters": "부산영업본부",
+    "sort_order": 443
+  },
+  {
+    "department": "부산동래지점",
+    "headquarters": "부산영업본부",
+    "sort_order": 446
+  },
+  {
+    "department": "부산북부지점",
+    "headquarters": "부산영업본부",
+    "sort_order": 450
+  },
+  {
+    "department": "부산중부지점",
+    "headquarters": "부산영업본부",
+    "sort_order": 458
+  },
+  {
+    "department": "부산사상지점",
+    "headquarters": "부산영업본부",
+    "sort_order": 462
+  },
+  {
+    "department": "전남영업본부",
+    "headquarters": "전남영업본부",
+    "sort_order": 466
+  },
+  {
+    "department": "광주지점",
+    "headquarters": "전남영업본부",
+    "sort_order": 467
+  },
+  {
+    "department": "광주동부지점",
+    "headquarters": "전남영업본부",
+    "sort_order": 472
+  },
+  {
+    "department": "광주서부지점",
+    "headquarters": "전남영업본부",
+    "sort_order": 476
+  },
+  {
+    "department": "광주남부지점",
+    "headquarters": "전남영업본부",
+    "sort_order": 481
+  },
+  {
+    "department": "전남서부지점",
+    "headquarters": "전남영업본부",
+    "sort_order": 487
+  },
+  {
+    "department": "여수지점",
+    "headquarters": "전남영업본부",
+    "sort_order": 491
+  },
+  {
+    "department": "순천지점",
+    "headquarters": "전남영업본부",
+    "sort_order": 494
+  },
+  {
+    "department": "전북영업본부",
+    "headquarters": "전북영업본부",
+    "sort_order": 498
+  },
+  {
+    "department": "전주지점",
+    "headquarters": "전북영업본부",
+    "sort_order": 499
+  },
+  {
+    "department": "전주남부지점",
+    "headquarters": "전북영업본부",
+    "sort_order": 504
+  },
+  {
+    "department": "전북지점",
+    "headquarters": "전북영업본부",
+    "sort_order": 509
+  },
+  {
+    "department": "병원영업본부",
+    "headquarters": "병원영업본부",
+    "sort_order": 514
+  },
+  {
+    "department": "병원영업1팀",
+    "headquarters": "병원영업본부",
+    "sort_order": 517
+  },
+  {
+    "department": "병원영업2팀",
+    "headquarters": "병원영업본부",
+    "sort_order": 521
+  },
+  {
+    "department": "병원영업3팀",
+    "headquarters": "병원영업본부",
+    "sort_order": 524
+  },
+  {
+    "department": "병원영업4팀",
+    "headquarters": "병원영업본부",
+    "sort_order": 530
+  }
+]

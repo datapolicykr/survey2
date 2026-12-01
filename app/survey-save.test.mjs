@@ -22,3 +22,15 @@ assert.equal(response.status,201);assert.equal(captured.link_fee,'15000');
 response=await POST(request({...draft,contract:{...draft.contract,expiry:'2026-13'}}));assert.equal(response.status,400);
 response=await POST(request({...draft,devices:{...draft.devices,multi:{...draft.devices.multi,use:true}}}));assert.equal(response.status,400);
 console.log('PASS: 새 화면 값 저장, 미선택 패드 공란, 동시 선택 거부, 날짜 검증 (실제 DB 기록 없음)');
+// Revised records are appended only after the existing staff authorization check.
+draft={...draft,usePeriod:'2년',improvement:'방문 지원',memo:'현장 확인 완료'};
+response=await POST(request(draft));assert.equal(response.status,201);
+assert.equal(captured.terminal_use_period,'2년');assert.equal(captured.field_memo,'현장 확인 완료');
+assert.ok(captured.improvement_items.includes('방문 지원'));assert.ok(captured.contract_terms.includes(draft.contract.usage));
+let inserts=0;
+globalThis.fetch=async(url,options)=>{if(url.includes('/rpc/'))return Response.json(null,{status:401});inserts++;return new Response(null,{status:201})};
+const editRequest=()=>new Request('https://test.invalid/api/surveys',{method:'POST',body:JSON.stringify({draft,facility_key:'clinic-1'})});
+response=await POST(editRequest());assert.equal(response.status,401);assert.equal(inserts,0);
+globalThis.fetch=async(url,options)=>{if(url.includes('/rpc/'))return Response.json([]);captured=JSON.parse(options.body);inserts++;return new Response(null,{status:201})};
+response=await POST(editRequest());assert.equal(response.status,201);assert.equal(inserts,1);assert.equal(captured.survey_details.facility_key,'clinic-1');
+console.log('PASS: 추가 조사항목 저장, 수정 권한 거부, 담당병원 키와 수정 이력 보존');
